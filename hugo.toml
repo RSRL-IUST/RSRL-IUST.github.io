@@ -12,12 +12,9 @@ disableKinds = ["taxonomy", "term"]
 
 [params]
   labShort = "RSRL"
-  # Lab logo: path under static/, e.g. "img/lab-logo.svg". Empty shows a placeholder box.
-  labLogo = ""
   universityURL = "https://www.iust.ac.ir/"
   githubOrg = "https://github.com/RSRL-IUST"
-  # LinkedIn page address. Empty shows the name without a link.
-  linkedin = ""
+  linkedin = "https://www.linkedin.com/company/rsrl-iust"
   # Set when the university subdomain exists; pages then point search engines there.
   canonicalBase = ""
   # Farsi typeface under test: "vazirmatn" or "plex-arabic" (see PLAN.md section 6).

@@ -81,9 +81,9 @@ main.wrap { padding-block-end: 3rem; min-height: 60vh; }
 .bar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 0.75rem; }
 .brand { display: flex; align-items: center; gap: 0.75rem; color: var(--text); text-decoration: none; }
 .brand { min-width: 0; }
-/* The lab logo and the university logo share one height. */
+/* The lab symbol is wide, so it is lower than the university logo to look the same size. */
 .logo { block-size: var(--logo); inline-size: auto; max-inline-size: none; flex: none; }
-.logo-placeholder { inline-size: var(--logo); display: grid; place-items: center; padding: 0.25rem; border: 1px dashed var(--muted); color: var(--muted); font-size: 0.75rem; line-height: 1.4; text-align: center; }
+.logo-symbol { block-size: calc(var(--logo) * 0.72); }
 .uni-link { flex: none; }
 .nav-row { display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; }
 .nav-row .lang { padding-block: 0.6rem; flex: none; }
@@ -199,7 +199,6 @@ tbody th { font-weight: 600; white-space: nowrap; }
 .footer-grid { display: grid; gap: 1rem 2rem; align-items: start; }
 .footer-grid p { margin: 0; }
 .footer-logos { --logo: 5.5rem; display: flex; gap: 1rem; }
-.link-pending { color: var(--muted); }
 .footer-lab { font-weight: 600; }
 .footer-links { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; }
 @media (min-width: 52rem) { .footer-grid { grid-template-columns: auto 1fr auto; } }

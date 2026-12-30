@@ -1,11 +1,11 @@
 {{- /*
-  Lab logo and name at the start of the row, university logo at the end.
-  The lab logo is a placeholder box until params.labLogo is set in hugo.toml.
+  Lab symbol and name at the start of the row, university logo at the end.
+  The symbol is used without the lettering, because the short name is written beside it.
 */ -}}
 <header class="site-header">
   <div class="wrap bar">
     <a class="brand" href="{{ site.Home.RelPermalink }}">
-      {{ partial "lab-logo.html" . }}
+      <img class="logo logo-symbol" src="{{ "img/rsrl-symbol.svg" | relURL }}" alt="" width="876" height="539">
       <span class="brand-text">
         <span class="brand-lab">{{ site.Params.labName }} (<bdi>{{ site.Params.labShort }}</bdi>)</span>
         <span class="brand-uni">{{ site.Params.university }}</span>

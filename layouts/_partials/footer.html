@@ -1,7 +1,7 @@
 <footer class="site-footer">
   <div class="wrap footer-grid">
     <div class="footer-logos">
-      {{ partial "lab-logo.html" . }}
+      <img class="logo" src="{{ "img/rsrl-logo.svg" | relURL }}" alt="{{ site.Params.labShort }}" width="885" height="799">
       <img class="logo" src="{{ "img/iust-logo.svg" | relURL }}" alt="" width="591" height="600">
     </div>
     <div>
@@ -13,8 +13,7 @@
       <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
       {{- end }}
       <li><a href="{{ site.Params.githubOrg }}" rel="noopener">GitHub</a></li>
-      {{- /* An <a> without href is HTML's placeholder link: visible but not clickable. */}}
-      <li>{{ with site.Params.linkedin }}<a href="{{ . }}" rel="noopener">LinkedIn</a>{{ else }}<a class="link-pending">LinkedIn</a>{{ end }}</li>
+      <li><a href="{{ site.Params.linkedin }}" rel="noopener">LinkedIn</a></li>
     </ul>
   </div>
 </footer>
